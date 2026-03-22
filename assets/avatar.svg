@@ -1,0 +1,9 @@
+<svg width="600" height="600" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="600" rx="48" fill="#EFF6FF"/>
+  <circle cx="300" cy="230" r="110" fill="#BFDBFE"/>
+  <path d="M150 510C165 404 219 350 300 350C381 350 435 404 450 510" fill="#93C5FD"/>
+  <circle cx="262" cy="220" r="10" fill="#1E3A8A"/>
+  <circle cx="338" cy="220" r="10" fill="#1E3A8A"/>
+  <path d="M260 280C273 296 289 304 300 304C311 304 327 296 340 280" stroke="#1E3A8A" stroke-width="10" stroke-linecap="round"/>
+  <text x="300" y="560" text-anchor="middle" fill="#1E3A8A" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700">Avatar Placeholder</text>
+</svg>

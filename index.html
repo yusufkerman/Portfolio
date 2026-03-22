@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Game Developer portfolio website showcasing awarded game jam projects and published titles."
+    />
+    <title>Portfolio | Game Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="projectModal" class="modal" aria-hidden="true" role="dialog">
+      <div class="modal-overlay"></div>
+      <div class="modal-content">
+        <button id="modalClose" class="modal-close" aria-label="Close modal">×</button>
+        <div id="modalBody"></div>
+      </div>
+    </div>
+
+    <header class="site-header" id="home">
+      <div class="container nav-wrap">
+        <a class="brand" href="#home">Yusuf Kerman</a>
+
+        <button
+          class="mobile-menu-toggle"
+          id="mobileMenuToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDropdown"
+        >
+          ☰
+        </button>
+
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="#home" data-i18n="nav.home">Home</a>
+          <a href="#about" data-i18n="nav.about">About</a>
+          <a href="#projects" data-i18n="nav.projects">Projects</a>
+          <a href="#cv" data-i18n="nav.cv">CV</a>
+          <a href="#contact" data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <button id="langToggle" class="lang-toggle" aria-label="Language toggle">
+          TR | EN
+        </button>
+      </div>
+
+      <div id="mobileDropdown" class="mobile-dropdown" aria-hidden="true">
+        <a href="#home" data-i18n="nav.home">Home</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#cv" data-i18n="nav.cv">CV</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+        <button id="langToggleMobile" class="lang-toggle mobile" aria-label="Language toggle">
+          TR | EN
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-section section">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow" data-i18n="hero.eyebrow">Game Developer</p>
+            <h1 data-i18n="hero.title">Game Developer & Software Engineer</h1>
+            <p class="hero-text" data-i18n="hero.subtitle">
+              Crafting high-quality gameplay experiences with a focus on clean software architecture and scalable systems.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects" data-i18n="hero.ctaPrimary">View Projects</a>
+              <a class="btn btn-secondary" href="#contact" data-i18n="hero.ctaSecondary">Contact Me</a>
+            </div>
+          </div>
+
+          <div class="avatar-card">
+            <img src="assets/profilephoto.jpeg" alt="Yusuf Kerman" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container narrow">
+          <h2 data-i18n="about.title">About</h2>
+          <p data-i18n="about.p1">
+            Hello, I'm Yusuf. I've been developing games since I was 15 years old. Through this journey, I've gained solid experience and skills—from hobby projects developed solo, to award-winning game jam titles with teams, and freelance work. I am currently a 3rd-year Software Engineering student at Firat University, where I've learned the importance of code quality and sustainability while developing game software. Recently, I have been focusing on building my own graphics and physics engine systems through low-level graphics APIs such as OpenGL to deepen my technical expertise.
+          </p>
+
+          <div class="skills-block">
+            <h3 data-i18n="about.skillsTitle">Core Skills</h3>
+            <ul class="chip-list">
+              <li>Unity</li>
+              <li>C#</li>
+              <li>C++</li>
+              <li>OOP Design</li>
+              <li>Gameplay Programming</li>
+              <li>Rapid Prototyping</li>
+              <li>Team Collaboration</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="projects">
+        <div class="container">
+          <div class="section-head">
+            <h2 data-i18n="projects.title">Projects</h2>
+            <p data-i18n="projects.subtitle">Awarded and published work, organized by category.</p>
+          </div>
+          <div id="projectsGrid" class="projects-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section" id="cv">
+        <div class="container">
+          <div class="section-head cv-head">
+            <h2 data-i18n="cv.title">CV</h2>
+            <p data-i18n="cv.subtitle">Aşağıda CV dosyamı doğrudan görüntüleyebilir veya indirebilirsiniz.</p>
+          </div>
+
+          <button id="cvToggleBtn" class="btn btn-secondary cv-toggle-btn" type="button" data-i18n="cv.open">
+            CV'yi Aç
+          </button>
+
+          <div id="cvViewerWrap" class="cv-viewer-wrap collapsed" aria-hidden="true">
+            <a
+              class="btn btn-primary cv-download-floating"
+              href="assets/CV%20Yusuf%20Kerman.pdf"
+              download="Yusuf_Kerman_CV.pdf"
+              data-i18n="cv.download"
+            >
+              CV İndir
+            </a>
+
+            <iframe
+              class="cv-frame"
+              src="assets/CV%20Yusuf%20Kerman.pdf#toolbar=1&view=FitH"
+              title="Yusuf Kerman CV"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container narrow">
+          <h2 data-i18n="contact.title">Contact</h2>
+          <p data-i18n="contact.subtitle">You can reach me through the channels below.</p>
+
+          <ul class="contact-list">
+            <li>
+              <span>Portfolio</span>
+              <a href="https://bionluk.com/yusufkerman" target="_blank" rel="noreferrer">bionluk.com/yusufkerman</a>
+            </li>
+            <li>
+              <span>LinkedIn</span>
+              <a href="https://www.linkedin.com/in/yusuf-kerman/" target="_blank" rel="noreferrer">linkedin.com/in/yusuf-kerman</a>
+            </li>
+            <li>
+              <span>GitHub</span>
+              <a href="https://github.com/yusufkerman" target="_blank" rel="noreferrer">github.com/yusufkerman</a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p data-i18n="footer.copy">© 2026 Yusuf Kerman'ın Portfolyosu</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
